@@ -177,7 +177,24 @@
         min-height: 44px;
     }
 
-    .legal-document {
-        padding-top: 100px;
+    .legal-document .legal-section {
+        margin-top: 24px;
+    }
+
+    .legal-contents {
+        margin-block: 24px;
+        padding-block: 16px;
+    }
+
+    .legal-contents a {
+        display: block;
+        padding-block: 4px;
+    }
+
+    .legal-page .site-footer a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
     }
 }
