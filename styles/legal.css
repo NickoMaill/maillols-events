@@ -176,4 +176,8 @@
         justify-content: center;
         min-height: 44px;
     }
+
+    .legal-document {
+        padding-top: 100px;
+    }
 }
