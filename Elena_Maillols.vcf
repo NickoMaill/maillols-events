@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Éléna Maillols
+N:Maillols;Éléna;;;
+ORG:Maillols Event
+TITLE:Responsable de projets événementiels
+TEL;TYPE=CELL:+33609181496
+EMAIL;TYPE=INTERNET:contact@maillolsevent.com
+URL:https://maillolsevent.com/
+ADR;TYPE=WORK:;;47 rue Vivienne;Paris;;75002;France
+END:VCARD

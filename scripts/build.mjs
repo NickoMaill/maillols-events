@@ -15,6 +15,7 @@ const build = [
 			{ name: "web.min.css", src: root + "/styles" },
 			{ name: "custom.bootstrap.min.css", src: root + "/styles" },
 			{ name: "legal.css", src: root + "/styles" },
+			{ name: "card.css", src: root + "/styles" },
 			{ name: "animate.min.css", src: root + "/styles/libs" },
 		],
 	},
@@ -42,7 +43,10 @@ const build = [
 	},
 	{
 		folder: null,
-		files: [{ name: "", src: root + "/public", isFolder: true }],
+		files: [
+			{ name: "", src: root + "/public", isFolder: true },
+			{ name: "Elena_Maillols.vcf", src: root },
+		],
 	},
 ];
 
@@ -70,7 +74,7 @@ build.forEach((d) => {
 	});
 });
 
-for (const page of ["index.html", "mentions-legales.html", "politique-confidentialite.html"]) {
+for (const page of ["index.html", "mentions-legales.html", "politique-confidentialite.html", "elena.html"]) {
 	const htmlFile = path.join(root, page);
 
 	let content = fs.readFileSync(htmlFile, { encoding: "utf-8" });
