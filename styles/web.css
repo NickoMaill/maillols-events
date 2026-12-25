@@ -201,7 +201,7 @@ a {
 }
 
 .contact-button:hover {
-  background: rgb(66.9396140926%, 18.8372783376%, 17.4917584564%);
+  background: rgb(170.6960159363, 48.035059761, 44.6039840637);
   color: #fff;
   transform: translateY(-1px);
 }
@@ -355,6 +355,7 @@ a {
 
 @media (max-width: 512px) {
   .portrait-visual {
+    width: -moz-fit-content !important;
     width: fit-content !important;
   }
 }
@@ -424,6 +425,4 @@ a {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
   }
-}
-
-/*# sourceMappingURL=web.css.map */
+}/*# sourceMappingURL=web.css.map */
