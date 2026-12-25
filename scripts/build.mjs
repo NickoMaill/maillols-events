@@ -29,8 +29,8 @@ const build = [
 	{
 		folder: distPath + "/fonts",
 		files: [
-			{ name: "Athelas", src: root + "/fonts", isFolder: true },
-			{ name: "Bebas_Neue", src: root + "/fonts", isFolder: true },
+			{ name: "Baskerville", src: root + "/fonts", isFolder: true },
+			{ name: "Antonio", src: root + "/fonts", isFolder: true },
 		],
 	},
 	{
@@ -67,7 +67,7 @@ build.forEach((d) => {
 	fs.mkdirSync(d.folder ?? distPath, { recursive: true });
 	d.files.forEach((f) => {
 		if (f.isFolder) {
-			fs.cpSync(f.src, d.folder ?? distPath, { recursive: true });
+			fs.cpSync(path.join(f.src, f.name), path.join(d.folder ?? distPath, f.name), { recursive: true });
 		} else {
 			fs.copyFileSync(path.join(f.src, f.name), path.join(d.folder ?? distPath, f.name));
 		}

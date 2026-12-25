@@ -8621,12 +8621,12 @@ textarea.form-control-lg {
   font-family: var(--bs-font-monospace) !important;
 }
 
-.font-athelas {
-  font-family: "Athelas", Georgia, serif !important;
+.font-baskerville {
+  font-family: "Libre Baskerville", Georgia, serif !important;
 }
 
-.font-bebas {
-  font-family: "Bebas Neue", "Arial Narrow", sans-serif !important;
+.font-antonio {
+  font-family: "Antonio", "Arial Narrow", sans-serif !important;
 }
 
 .fs-1 {

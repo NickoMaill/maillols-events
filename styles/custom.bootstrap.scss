@@ -38,8 +38,8 @@ $utilities: map-merge(
                 values: map-merge(
                     map-get(map-get($utilities, 'font-family'), 'values'),
                     (
-                        'athelas': ('Athelas', Georgia, serif),
-                        'bebas': ('Bebas Neue', 'Arial Narrow', sans-serif)
+                        'baskerville': ('Libre Baskerville', Georgia, serif),
+                        'antonio': ('Antonio', 'Arial Narrow', sans-serif)
                     )
                 )
             )

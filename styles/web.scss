@@ -1,75 +1,142 @@
 @import './customs/variables';
 
+$antonio-size-adjust: 85%;
+
 @font-face {
-    font-family: "Bebas Neue";
-    src: url("../fonts/Bebas_Neue/BebasNeuePro-Thin.ttf") format("truetype");
+    font-family: "Antonio";
+    src: url("../fonts/Antonio/Antonio-Thin.ttf") format("truetype");
     font-weight: 100;
     font-style: normal;
     font-display: swap;
+    size-adjust: $antonio-size-adjust;
 }
 
 @font-face {
-    font-family: "Bebas Neue";
-    src: url("../fonts/Bebas_Neue/BebasNeuePro-Book.ttf") format("truetype");
-    font-weight: 400;
+    font-family: "Antonio";
+    src: url("../fonts/Antonio/Antonio-ExtraLight.ttf") format("truetype");
+    font-weight: 200;
     font-style: normal;
     font-display: swap;
+    size-adjust: $antonio-size-adjust;
 }
 
 @font-face {
-    font-family: "Bebas Neue";
-    src: url("../fonts/Bebas_Neue/BebasNeuePro-Regular.ttf") format("truetype");
-    font-weight: 500;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: "Bebas Neue";
-    src: url("../fonts/Bebas_Neue/BebasNeuePro-Bold.ttf") format("truetype");
-    font-weight: 700;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: "Athelas";
-    src: url("../fonts/Athelas/Athelas-Regular.ttf") format("truetype");
-    font-weight: 400;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: "Athelas";
-    src: url("../fonts/Athelas/Athelas-Italic.ttf") format("truetype");
-    font-weight: 400;
-    font-style: italic;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: "Athelas";
-    src: url("../fonts/Athelas/Athelas-Bold.ttf") format("truetype");
-    font-weight: 700;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: "Athelas";
-    src: url("../fonts/Athelas/Athelas-BoldItalic.ttf") format("truetype");
-    font-weight: 700;
-    font-style: italic;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: "Athelas";
-    src: url("../fonts/Athelas/Athelas-Book.otf") format("opentype");
+    font-family: "Antonio";
+    src: url("../fonts/Antonio/Antonio-Light.ttf") format("truetype");
     font-weight: 300;
     font-style: normal;
     font-display: swap;
+    size-adjust: $antonio-size-adjust;
+}
+
+@font-face {
+    font-family: "Antonio";
+    src: url("../fonts/Antonio/Antonio-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    size-adjust: $antonio-size-adjust;
+}
+
+@font-face {
+    font-family: "Antonio";
+    src: url("../fonts/Antonio/Antonio-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+    size-adjust: $antonio-size-adjust;
+}
+
+@font-face {
+    font-family: "Antonio";
+    src: url("../fonts/Antonio/Antonio-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    size-adjust: $antonio-size-adjust;
+}
+
+@font-face {
+    font-family: "Antonio";
+    src: url("../fonts/Antonio/Antonio-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+    size-adjust: $antonio-size-adjust;
+}
+
+$baskerville-size-adjust: 85%;
+
+@font-face {
+    font-family: "Libre Baskerville";
+    src: url("../fonts/Baskerville/LibreBaskerville-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    size-adjust: $baskerville-size-adjust;
+}
+
+@font-face {
+    font-family: "Libre Baskerville";
+    src: url("../fonts/Baskerville/LibreBaskerville-Italic.ttf") format("truetype");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+    size-adjust: $baskerville-size-adjust;
+}
+
+@font-face {
+    font-family: "Libre Baskerville";
+    src: url("../fonts/Baskerville/LibreBaskerville-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+    size-adjust: $baskerville-size-adjust;
+}
+
+@font-face {
+    font-family: "Libre Baskerville";
+    src: url("../fonts/Baskerville/LibreBaskerville-MediumItalic.ttf") format("truetype");
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+    size-adjust: $baskerville-size-adjust;
+}
+
+@font-face {
+    font-family: "Libre Baskerville";
+    src: url("../fonts/Baskerville/LibreBaskerville-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    size-adjust: $baskerville-size-adjust;
+}
+
+@font-face {
+    font-family: "Libre Baskerville";
+    src: url("../fonts/Baskerville/LibreBaskerville-SemiBoldItalic.ttf") format("truetype");
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+    size-adjust: $baskerville-size-adjust;
+}
+
+@font-face {
+    font-family: "Libre Baskerville";
+    src: url("../fonts/Baskerville/LibreBaskerville-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+    size-adjust: $baskerville-size-adjust;
+}
+
+@font-face {
+    font-family: "Libre Baskerville";
+    src: url("../fonts/Baskerville/LibreBaskerville-BoldItalic.ttf") format("truetype");
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+    size-adjust: $baskerville-size-adjust;
 }
 
 :root {
@@ -111,13 +178,13 @@ a {
     background-size: clamp(420px, 34vw, 980px) auto;
 }
 
-.font-athelas {
-    font-weight: 300;
+.font-baskerville {
+    font-weight: 400;
     line-height: 1.15;
 }
 
-.font-bebas {
-    font-weight: 500;
+.font-antonio {
+    font-weight: 300;
     line-height: 1;
     letter-spacing: 0.12em;
     text-transform: uppercase;
